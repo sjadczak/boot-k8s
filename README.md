@@ -1,3 +1,3 @@
 # Boot.dev Kubernetes course
 
-Learning about k8s via [https://boot.dev](boot.dev)
+Learning about k8s via [boot.dev](https://boot.dev)
